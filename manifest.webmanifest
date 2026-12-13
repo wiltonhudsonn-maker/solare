@@ -1,0 +1,16 @@
+{
+  "name": "Solare Eventos",
+  "short_name": "Solare",
+  "description": "Agenda, complementos e checklist das festas da Solare",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F0716",
+  "theme_color": "#0F0716",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
