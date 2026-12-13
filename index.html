@@ -13,7 +13,31 @@
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-PLACEHOLDER_BODY
+<div id="app">
+  <aside id="sidebar">
+    <div class="marca">
+      <div class="logo">S</div>
+      <div><b>Solare Eventos</b><span>agenda &amp; financeiro</span></div>
+    </div>
+    <nav id="navDesk"></nav>
+    <div class="sideFoot">Seus dados ficam neste aparelho.<br>Backup em Ajustes.</div>
+  </aside>
+  <main id="main">
+    <div class="topbar">
+      <div style="flex:1;min-width:0">
+        <h1 id="titulo">Painel</h1>
+        <div class="sub" id="subtitulo"></div>
+      </div>
+      <button class="icbtn" data-act="ir" data-v="ajustes" title="Ajustes">⚙️</button>
+      <button class="icbtn" data-act="novoEvento" title="Novo evento" style="background:linear-gradient(135deg,#B565F8,#7C3AED);border:0">＋</button>
+    </div>
+    <div class="wrap" id="view"></div>
+  </main>
+</div>
+<nav id="navMob"></nav>
+<button id="fab" data-act="novoEvento">＋</button>
+<div id="modal"></div>
+<div class="toast" id="toast"></div>
 <script src="js/min-1.js"></script>
 <script src="js/min-2.js"></script>
 <script src="js/min-3.js"></script>
